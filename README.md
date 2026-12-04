@@ -14,3 +14,32 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<div align="center">
+
+# Olá! Eu sou CaioWiederkehr 👋
+
+**Estudante do Técnico em Desenvolvimento de Sistemas ** • Focado(a) em [sua principal especialidade]
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Email](https://shields.io)](mailto:seuemail@exemplo.com)
+
+</div>
+
+---
+
+### 🧑‍💻 Sobre mim
+- 🔭 Atualmente trabalhando com **[Projeto ou Empresa]**
+- 🌱 Aprendendo **[Tecnologia ou Tema]**
+- 💬 Pergunte-me sobre **[Assuntos que você domina]**
+
+### 🛠️ Tecnologias e ferramentas
+<p align="left">
+  <img src="https://skillicons.dev" alt="Minhas tecnologias" />
+</p>
+
+### 📊 Estatísticas no GitHub
+<div align="center">
+  <img src="https://vercel.app" alt="Estatísticas do GitHub" />
+  <img src="https://vercel.app" alt="Linguagens mais usadas" />
+</div>
